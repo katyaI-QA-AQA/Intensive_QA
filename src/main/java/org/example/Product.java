@@ -16,12 +16,9 @@ public class Product {
             this.country = country;
             this.price = price;
             this.isBooked = isBooked;
-        System.out.println("Hello and welcome!");
     }
 
     public void displayInfo() {
-        System.out.println("Товар: " + title + ", Цена: " + price +
-                ", Производитель: " + manufacturer + ", Страна: " + country +
-                ", Дата: " + productionDate + ", Забронирован: " + isBooked);
+        System.out.println("Товар: " + title + ", Цена: " + price + ", Производитель: " + manufacturer + ", Страна: " + country + ", Дата: " + productionDate + ", Забронирован: " + isBooked);
     }
 }
