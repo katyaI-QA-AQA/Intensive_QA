@@ -1,21 +1,21 @@
 package org.example;
 
 public class Product {
-        private String title;
-        private String productionDate;
-        private String manufacturer;
-        private String country;
-        private int price;
-        private boolean isBooked;
+    private String title;
+    private String productionDate;
+    private String manufacturer;
+    private String country;
+    private int price;
+    private boolean isBooked;
 
-        public Product(String title, String productionDate, String manufacturer,
-                String country, int price, boolean isBooked) {
-            this.title = title;
-            this.productionDate = productionDate;
-            this.manufacturer = manufacturer;
-            this.country = country;
-            this.price = price;
-            this.isBooked = isBooked;
+    public Product(String title, String productionDate, String manufacturer,
+                   String country, int price, boolean isBooked) {
+        this.title = title;
+        this.productionDate = productionDate;
+        this.manufacturer = manufacturer;
+        this.country = country;
+        this.price = price;
+        this.isBooked = isBooked;
     }
 
     public void displayInfo() {
