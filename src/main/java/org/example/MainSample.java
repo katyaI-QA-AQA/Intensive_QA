@@ -16,6 +16,14 @@ public class MainSample {
         promoteAll(students);
         printStudents(students, 2);
         printStudents(students, 3);
+
+        PhoneDirectory myBook = new PhoneDirectory();
+        myBook.add("Иванов", "+375 29 123 11 11");
+        myBook.add("Петров", "+375 33 123 12 12");
+        myBook.add("Иванов", "+375 29 123 12 12");
+
+        System.out.println("Телефоны Иванова: " + myBook.get("Иванов"));
+        System.out.println("Телефоны Сидорова: " + myBook.get("Сидоров"));
     }
 
     public static void promoteAll(Set<Student> students) {
