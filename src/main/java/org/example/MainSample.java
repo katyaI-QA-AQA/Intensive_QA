@@ -34,7 +34,7 @@ public class MainSample {
 
         try {
             int[] smallArr = {1, 2};
-            System.out.println(smallArr[10]); // Пытаемся взять 10-й элемент, которого нет
+            System.out.println(smallArr[10]);
         } catch (ArrayIndexOutOfBoundsException e) {
             System.out.println("Поймали стандартную ошибку: Выход за границы массива!");
         }
