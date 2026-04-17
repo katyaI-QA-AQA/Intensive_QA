@@ -1,17 +1,35 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
 public class MainSample {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        Set<Student> students = new HashSet<>();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        students.add(new Student("Петр", "15A", 1, List.of(4, 4, 3, 2, 4)));
+        students.add(new Student("Иван", "15B", 1, List.of(2, 3, 2, 1, 4)));
+        students.add(new Student("Женя", "15C", 2, List.of(5, 4, 5, 3, 4)));
+
+        students.removeIf(s -> s.getAverageGrade() < 3.0);
+        promoteAll(students);
+        printStudents(students, 2);
+        printStudents(students, 3);
+    }
+
+    public static void promoteAll(Set<Student> students) {
+        for (Student s : students) {
+            s.course++;
+        }
+    }
+
+    public static void printStudents(Set<Student> students, int course) {
+        System.out.println("Ищем студентов " + course + " курса:");
+        for (Student s : students) {
+            if (s.course == course) {
+                System.out.println("- " + s.name);
+            }
         }
     }
 }
