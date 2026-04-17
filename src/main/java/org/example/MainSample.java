@@ -56,7 +56,6 @@ public class MainSample {
 
                     sum += Integer.parseInt(arr[i][j]);
                 } catch (NumberFormatException e) {
-
                     throw new MyArrayDataException(i, j);
                 }
             }
