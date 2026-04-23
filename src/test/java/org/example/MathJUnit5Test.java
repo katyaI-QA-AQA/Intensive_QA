@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 
-public class MathJUnitTest {
+public class MathJUnit5Test {
         MathOperations math = new MathOperations();
 
         @Test
